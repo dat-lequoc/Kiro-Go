@@ -2,7 +2,7 @@
 
 [![Go Version](https://img.shields.io/badge/Go-1.21+-00ADD8?style=flat&logo=go)](https://go.dev/)
 [![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?style=flat&logo=docker)](https://www.docker.com/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Upstream license](https://img.shields.io/badge/Upstream-MIT-green.svg)](LICENSE)
 
 Convert Kiro accounts to OpenAI / Anthropic compatible API service.
 
@@ -127,4 +127,4 @@ For educational and research purposes only. Not affiliated with Amazon, AWS, or 
 
 ## License
 
-[MIT](LICENSE)
+Upstream code uses [MIT](LICENSE). Original contributions by dat-lequoc in this fork are licensed under [MITNC-1.0](LICENSE-MITNC).
